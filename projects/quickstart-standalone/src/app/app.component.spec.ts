@@ -1,3 +1,4 @@
+import { beforeEach, describe, expect, it } from 'vitest';
 import { TestBed } from '@angular/core/testing';
 import { provideHttpClient, withXhr } from '@angular/common/http';
 import {
@@ -8,15 +9,15 @@ import { provideOAuthClient } from 'angular-oauth2-oidc';
 import { AppComponent } from './app.component';
 
 describe('AppComponent', () => {
-  beforeEach(async () => {
-    await TestBed.configureTestingModule({
+  beforeEach(() => {
+    TestBed.configureTestingModule({
       imports: [AppComponent],
       providers: [
         provideHttpClient(withXhr()),
         provideHttpClientTesting(),
         provideOAuthClient(),
       ],
-    }).compileComponents();
+    });
   });
 
   it('should create the app', () => {

@@ -273,9 +273,6 @@
               "browser": ""
             },
             "index": "projects/quickstart-standalone/src/index.html",
-            "polyfills": [
-              "zone.js"
-            ],
             "tsConfig": "projects/quickstart-standalone/tsconfig.app.json",
             "assets": [
               "projects/quickstart-standalone/src/favicon.ico",
@@ -331,21 +328,9 @@
           }
         },
         "test": {
-          "builder": "@angular/build:karma",
+          "builder": "@angular/build:unit-test",
           "options": {
-            "polyfills": [
-              "zone.js",
-              "zone.js/testing"
-            ],
-            "tsConfig": "projects/quickstart-standalone/tsconfig.spec.json",
-            "assets": [
-              "projects/quickstart-standalone/src/favicon.ico",
-              "projects/quickstart-standalone/src/assets"
-            ],
-            "styles": [
-              "projects/quickstart-standalone/src/styles.css"
-            ],
-            "scripts": []
+            "tsConfig": "projects/quickstart-standalone/tsconfig.spec.json"
           }
         }
       }
