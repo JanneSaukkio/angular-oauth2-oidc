@@ -152,9 +152,6 @@
               "browser": ""
             },
             "index": "projects/quickstart-demo/src/index.html",
-            "polyfills": [
-              "projects/quickstart-demo/src/polyfills.ts"
-            ],
             "tsConfig": "projects/quickstart-demo/tsconfig.app.json",
             "aot": false,
             "assets": [
@@ -192,7 +189,8 @@
                   "maximumError": "5mb"
                 }
               ]
-            }
+            },
+            "development": {}
           },
           "defaultConfiguration": ""
         },
@@ -214,22 +212,9 @@
           }
         },
         "test": {
-          "builder": "@angular/build:karma",
+          "builder": "@angular/build:unit-test",
           "options": {
-            "main": "projects/quickstart-demo/src/test.ts",
-            "polyfills": [
-              "projects/quickstart-demo/src/polyfills.ts"
-            ],
-            "tsConfig": "projects/quickstart-demo/tsconfig.spec.json",
-            "karmaConfig": "projects/quickstart-demo/karma.conf.js",
-            "assets": [
-              "projects/quickstart-demo/src/favicon.ico",
-              "projects/quickstart-demo/src/assets"
-            ],
-            "styles": [
-              "projects/quickstart-demo/src/styles.css"
-            ],
-            "scripts": []
+            "tsConfig": "projects/quickstart-demo/tsconfig.spec.json"
           }
         }
       }
