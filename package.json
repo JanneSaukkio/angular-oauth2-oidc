@@ -9,7 +9,7 @@
     "build": "npm run prettier && ng build --configuration production --project lib && npm run copy:readme && npm run copy:license && npm run docs",
     "build:jwks": "npm run prettier && ng build angular-oauth2-oidc-jwks --ts-config tsconfig.npm.json && npm run copyfiles:jwks",
     "test": "ng test",
-    "test:ci": "ng test lib --watch=false && ng test sample --watch=false --browsers=ChromeHeadless && ng test quickstart-demo --watch=false --browsers=ChromeHeadless && ng test quickstart-standalone --watch=false --browsers=ChromeHeadless && ng test angular-oauth2-oidc-jwks --watch=false --browsers=ChromeHeadless",
+    "test:ci": "ng test lib --watch=false && ng test sample --watch=false --browsers=ChromeHeadless && ng test quickstart-demo --watch=false --browsers=ChromeHeadless && ng test quickstart-standalone --watch=false --browsers=ChromeHeadless && ng test angular-oauth2-oidc-jwks --watch=false",
     "lint": "ng lint lib",
     "e2e": "ng e2e",
     "tsc": "tsc",

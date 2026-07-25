@@ -245,14 +245,15 @@
           "options": {
             "tsConfig": "projects/angular-oauth2-oidc-jwks/tsconfig.lib.json",
             "project": "projects/angular-oauth2-oidc-jwks/ng-package.json"
+          },
+          "configurations": {
+            "development": {}
           }
         },
         "test": {
-          "builder": "@angular/build:karma",
+          "builder": "@angular/build:unit-test",
           "options": {
-            "main": "projects/angular-oauth2-oidc-jwks/src/test.ts",
-            "tsConfig": "projects/angular-oauth2-oidc-jwks/tsconfig.spec.json",
-            "karmaConfig": "projects/angular-oauth2-oidc-jwks/karma.conf.js"
+            "tsConfig": "projects/angular-oauth2-oidc-jwks/tsconfig.spec.json"
           }
         }
       }
