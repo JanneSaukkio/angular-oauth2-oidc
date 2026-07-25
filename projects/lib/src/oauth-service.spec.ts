@@ -1,3 +1,4 @@
+import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { HttpParams, provideHttpClient } from '@angular/common/http';
 import {
   HttpTestingController,
@@ -69,6 +70,6 @@ describe('OAuthService', () => {
       request.flush('Token revoked');
     }
 
-    await expectAsync(revokePromise).toBeResolved();
+    await expect(revokePromise).resolves.not.toThrow();
   });
 });

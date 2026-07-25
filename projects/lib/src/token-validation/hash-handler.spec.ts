@@ -1,3 +1,4 @@
+import { beforeEach, describe, expect, it } from 'vitest';
 import { DefaultHashHandler } from './hash-handler';
 
 function toHex(rawHash: string): string {

@@ -9,7 +9,7 @@
     "build": "npm run prettier && ng build --configuration production --project lib && npm run copy:readme && npm run copy:license && npm run docs",
     "build:jwks": "npm run prettier && ng build angular-oauth2-oidc-jwks --ts-config tsconfig.npm.json && npm run copyfiles:jwks",
     "test": "ng test",
-    "test:ci": "ng test lib --watch=false --browsers=ChromeHeadless && ng test sample --watch=false --browsers=ChromeHeadless && ng test quickstart-demo --watch=false --browsers=ChromeHeadless && ng test quickstart-standalone --watch=false --browsers=ChromeHeadless && ng test angular-oauth2-oidc-jwks --watch=false --browsers=ChromeHeadless",
+    "test:ci": "ng test lib --watch=false && ng test sample --watch=false --browsers=ChromeHeadless && ng test quickstart-demo --watch=false --browsers=ChromeHeadless && ng test quickstart-standalone --watch=false --browsers=ChromeHeadless && ng test angular-oauth2-oidc-jwks --watch=false --browsers=ChromeHeadless",
     "lint": "ng lint lib",
     "e2e": "ng e2e",
     "tsc": "tsc",
@@ -61,6 +61,7 @@
     "github-contributors-list": "^1.2.5",
     "husky": "^7.0.4",
     "jasmine-core": "~3.8.0",
+    "jsdom": "^29.1.1",
     "karma": "~6.4.4",
     "karma-chrome-launcher": "~3.2.0",
     "karma-cli": "~2.0.0",
@@ -73,7 +74,8 @@
     "standard-version": "^9.5.0",
     "ts-node": "~10.9.2",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.62.1"
+    "typescript-eslint": "^8.62.1",
+    "vitest": "^4.1.10"
   },
   "config": {
     "commitizen": {
